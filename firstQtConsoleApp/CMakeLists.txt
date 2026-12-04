@@ -15,6 +15,8 @@ find_package(Qt${QT_VERSION_MAJOR} REQUIRED COMPONENTS Core)
 add_executable(firstQtConsoleApp
   main.cpp
   animal.h animal.cpp
+  source.h source.cpp
+  destination.h destination.cpp
 )
 target_link_libraries(firstQtConsoleApp Qt${QT_VERSION_MAJOR}::Core)
 
